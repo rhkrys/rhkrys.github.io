@@ -1,0 +1,17 @@
+{
+  "name": "crystalpugh-graphics",
+  "private": true,
+  "description": "Remotion animations for crystalpugh.com, bundled to ../assets/graphics.js",
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --minify --format=iife --target=es2019 --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --outfile=../assets/graphics.js"
+  },
+  "dependencies": {
+    "@remotion/player": "4.0.551",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2"
+  }
+}
